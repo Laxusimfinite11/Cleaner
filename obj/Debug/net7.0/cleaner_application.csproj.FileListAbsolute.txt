@@ -1,0 +1,28 @@
+C:\Users\user\Desktop\Intelligent Systems\cleaner_application\bin\Debug\net7.0\cleaner_application.exe
+C:\Users\user\Desktop\Intelligent Systems\cleaner_application\bin\Debug\net7.0\cleaner_application.deps.json
+C:\Users\user\Desktop\Intelligent Systems\cleaner_application\bin\Debug\net7.0\cleaner_application.runtimeconfig.json
+C:\Users\user\Desktop\Intelligent Systems\cleaner_application\bin\Debug\net7.0\cleaner_application.dll
+C:\Users\user\Desktop\Intelligent Systems\cleaner_application\bin\Debug\net7.0\cleaner_application.pdb
+C:\Users\user\Desktop\Intelligent Systems\cleaner_application\obj\Debug\net7.0\cleaner_application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Intelligent Systems\cleaner_application\obj\Debug\net7.0\cleaner_application.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Intelligent Systems\cleaner_application\obj\Debug\net7.0\cleaner_application.AssemblyInfo.cs
+C:\Users\user\Desktop\Intelligent Systems\cleaner_application\obj\Debug\net7.0\cleaner_application.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Intelligent Systems\cleaner_application\obj\Debug\net7.0\cleaner_application.dll
+C:\Users\user\Desktop\Intelligent Systems\cleaner_application\obj\Debug\net7.0\refint\cleaner_application.dll
+C:\Users\user\Desktop\Intelligent Systems\cleaner_application\obj\Debug\net7.0\cleaner_application.pdb
+C:\Users\user\Desktop\Intelligent Systems\cleaner_application\obj\Debug\net7.0\cleaner_application.genruntimeconfig.cache
+C:\Users\user\Desktop\Intelligent Systems\cleaner_application\obj\Debug\net7.0\ref\cleaner_application.dll
+C:\Users\ASUS\Desktop\Cleaner\bin\Debug\net7.0\cleaner_application.exe
+C:\Users\ASUS\Desktop\Cleaner\bin\Debug\net7.0\cleaner_application.deps.json
+C:\Users\ASUS\Desktop\Cleaner\bin\Debug\net7.0\cleaner_application.runtimeconfig.json
+C:\Users\ASUS\Desktop\Cleaner\bin\Debug\net7.0\cleaner_application.dll
+C:\Users\ASUS\Desktop\Cleaner\bin\Debug\net7.0\cleaner_application.pdb
+C:\Users\ASUS\Desktop\Cleaner\obj\Debug\net7.0\cleaner_application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\Cleaner\obj\Debug\net7.0\cleaner_application.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\Cleaner\obj\Debug\net7.0\cleaner_application.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\Cleaner\obj\Debug\net7.0\cleaner_application.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\Cleaner\obj\Debug\net7.0\cleaner_application.dll
+C:\Users\ASUS\Desktop\Cleaner\obj\Debug\net7.0\refint\cleaner_application.dll
+C:\Users\ASUS\Desktop\Cleaner\obj\Debug\net7.0\cleaner_application.pdb
+C:\Users\ASUS\Desktop\Cleaner\obj\Debug\net7.0\cleaner_application.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\Cleaner\obj\Debug\net7.0\ref\cleaner_application.dll
