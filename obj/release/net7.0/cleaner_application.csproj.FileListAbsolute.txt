@@ -1,0 +1,14 @@
+C:\Users\ASUS\Downloads\Cleaner\bin\release\net7.0\cleaner_application.exe
+C:\Users\ASUS\Downloads\Cleaner\bin\release\net7.0\cleaner_application.deps.json
+C:\Users\ASUS\Downloads\Cleaner\bin\release\net7.0\cleaner_application.runtimeconfig.json
+C:\Users\ASUS\Downloads\Cleaner\bin\release\net7.0\cleaner_application.dll
+C:\Users\ASUS\Downloads\Cleaner\bin\release\net7.0\cleaner_application.pdb
+C:\Users\ASUS\Downloads\Cleaner\obj\release\net7.0\cleaner_application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Downloads\Cleaner\obj\release\net7.0\cleaner_application.AssemblyInfoInputs.cache
+C:\Users\ASUS\Downloads\Cleaner\obj\release\net7.0\cleaner_application.AssemblyInfo.cs
+C:\Users\ASUS\Downloads\Cleaner\obj\release\net7.0\cleaner_application.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Downloads\Cleaner\obj\release\net7.0\cleaner_application.dll
+C:\Users\ASUS\Downloads\Cleaner\obj\release\net7.0\refint\cleaner_application.dll
+C:\Users\ASUS\Downloads\Cleaner\obj\release\net7.0\cleaner_application.pdb
+C:\Users\ASUS\Downloads\Cleaner\obj\release\net7.0\cleaner_application.genruntimeconfig.cache
+C:\Users\ASUS\Downloads\Cleaner\obj\release\net7.0\ref\cleaner_application.dll
