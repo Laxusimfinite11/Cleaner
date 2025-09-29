@@ -4,6 +4,11 @@ using System.Threading.Tasks;
 
 namespace Clean
 {
+    public interface ICleaningStrategy
+    {
+        Task CleanAsync(Robot robot, Map map);
+    }
+
     public class Map
     {
         private static readonly Random Random = new Random();
@@ -60,6 +65,18 @@ namespace Clean
             }
         }
 
+        public bool IsFullyClean()
+        {
+            for (int y = 0; y < Height; y++)
+            {
+                for (int x = 0; x < Width; x++)
+                {
+                    if (_grid[x, y] == CellType.Dirt) return false;
+                }
+            }
+            return true;
+        }
+
         public void Display(int? robotX = null, int? robotY = null)
         {
             Console.Clear();
@@ -95,6 +112,7 @@ namespace Clean
     public class Robot
     {
         private readonly Map _map;
+        private ICleaningStrategy? _strategy;
         public int X { get; private set; }
         public int Y { get; private set; }
 
@@ -103,6 +121,11 @@ namespace Clean
             _map = map;
             X = 0;
             Y = 0;
+        }
+
+        public void SetStrategy(ICleaningStrategy strategy)
+        {
+            _strategy = strategy;
         }
 
         public bool MoveTo(int newX, int newY)
@@ -128,24 +151,68 @@ namespace Clean
 
         public async Task StartCleaningAsync()
         {
-            Console.WriteLine("Starting to clean the room.");
+            if (_strategy == null)
+            {
+                Console.WriteLine("No cleaning strategy set!");
+                return;
+            }
+            await _strategy.CleanAsync(this, _map);
+        }
+    }
+
+    // ================== STRATEGIES ===================
+
+    public class SPatternStrategy : ICleaningStrategy
+    {
+        public async Task CleanAsync(Robot robot, Map map)
+        {
+            Console.WriteLine("Starting S-Pattern Cleaning...");
             int direction = 1;
 
-            for (int y = 0; y < _map.Height; y++)
+            for (int y = 0; y < map.Height; y++)
             {
-                int startX = (direction == 1) ? 0 : _map.Width - 1;
-                int endX = (direction == 1) ? _map.Width : -1;
+                int startX = (direction == 1) ? 0 : map.Width - 1;
+                int endX = (direction == 1) ? map.Width : -1;
 
                 for (int x = startX; x != endX; x += direction)
                 {
-                    MoveTo(x, y);
-                    CleanCurrentCell();
+                    robot.MoveTo(x, y);
+                    robot.CleanCurrentCell();
                 }
                 direction *= -1;
-                await Task.Delay(100); 
+                await Task.Delay(100);
             }
         }
     }
+
+    public class RandomPatternStrategy : ICleaningStrategy
+    {
+        private static readonly Random Random = new Random();
+
+        public async Task CleanAsync(Robot robot, Map map)
+        {
+            Console.WriteLine("Starting Random Cleaning...");
+            while (!map.IsFullyClean())
+            {
+                int axis = Random.Next(0, 2);  // 0 = X, 1 = Y
+                int move = Random.Next(0, 2) == 0 ? -1 : 1;
+
+                if (axis == 0)
+                {
+                    robot.MoveTo(robot.X + move, robot.Y);
+                }
+                else
+                {
+                    robot.MoveTo(robot.X, robot.Y + move);
+                }
+
+                robot.CleanCurrentCell();
+                await Task.Delay(100);
+            }
+        }
+    }
+
+    // ================== MAIN ===================
 
     public class Program
     {
@@ -153,11 +220,20 @@ namespace Clean
         {
             Console.WriteLine("Hello, Bols.");
             Map myMap = new Map(10, 15);
-            myMap.SetDirt(8, 4);
-            Console.WriteLine($"Grid width is {myMap.Width} and height is {myMap.Height}");
 
             Robot tyler = new Robot(myMap);
+
+            // Choose strategy
+            Console.WriteLine("Choose Cleaning Strategy: (1) S-Pattern, (2) Random");
+            string choice = Console.ReadLine();
+
+            if (choice == "1")
+                tyler.SetStrategy(new SPatternStrategy());
+            else
+                tyler.SetStrategy(new RandomPatternStrategy());
+
             await tyler.StartCleaningAsync();
+
             Console.WriteLine("Done.");
             Console.ReadKey();
         }
